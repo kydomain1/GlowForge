@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Results - GlowForge</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .search-results-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        .search-results-header {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding: 2rem 0;
+            border-bottom: 1px solid var(--border-light);
+        }
+        
+        .search-query {
+            color: var(--secondary-color);
+            font-weight: 600;
+        }
+        
+        .results-count {
+            color: var(--text-light);
+            font-size: 1.1rem;
+            margin-top: 0.5rem;
+        }
+        
+        .search-result-item {
+            background: var(--white);
+            border-radius: var(--border-radius);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow-light);
+            transition: var(--transition);
+            border-left: 4px solid var(--secondary-color);
+        }
+        
+        .search-result-item:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-medium);
+        }
+        
+        .result-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: var(--primary-color);
+        }
+        
+        .result-title a {
+            color: inherit;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        .result-title a:hover {
+            color: var(--secondary-color);
+        }
+        
+        .result-meta {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+        
+        .result-category {
+            background: var(--background-light);
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-weight: 500;
+            color: var(--secondary-color);
+        }
+        
+        .result-excerpt {
+            color: var(--text-light);
+            line-height: 1.6;
+            margin-bottom: 1rem;
+        }
+        
+        .result-link {
+            color: var(--secondary-color);
+            font-weight: 500;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        .result-link:hover {
+            text-decoration: underline;
+        }
+        
+        .no-results {
+            text-align: center;
+            padding: 4rem 2rem;
+            color: var(--text-light);
+        }
+        
+        .no-results h2 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+        
+        .no-results p {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+        }
+        
+        .back-to-home {
+            display: inline-block;
+            background: var(--secondary-color);
+            color: var(--white);
+            padding: 0.75rem 1.5rem;
+            border-radius: var(--border-radius);
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+        
+        .back-to-home:hover {
+            background: #c0392b;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-top">
+                <div class="logo">
+                    <h1 class="logo-text"><a href="index.html">GlowForge</a></h1>
+                    <span class="logo-tagline">Premium Lifestyle Magazine</span>
+                </div>
+                <div class="header-social">
+                    <a href="https://www.facebook.com/GlowForgeMagazine" target="_blank" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://twitter.com/GlowForgeMag" target="_blank" class="social-icon"><i class="fab fa-twitter"></i></a>
+                    <a href="https://www.instagram.com/glowforgemagazine" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.youtube.com/@GlowForgeMagazine" target="_blank" class="social-icon"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <!-- Navigation -->
+            <nav class="nav">
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="categories/fashion.html" class="nav-link">Fashion & Accessories</a></li>
+                    <li><a href="categories/health.html" class="nav-link">Health & Beauty</a></li>
+                    <li><a href="categories/home.html" class="nav-link">Home & Garden</a></li>
+                    <li><a href="categories/travel.html" class="nav-link">Travel & Accommodation</a></li>
+                    <li><a href="categories/finance.html" class="nav-link">Finance & Insurance</a></li>
+                    <li><a href="categories/food.html" class="nav-link">Food & Beverage</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="search-container">
+                    <input type="text" class="search-input" placeholder="Search articles...">
+                    <button class="search-btn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Search Results -->
+    <main class="search-results-container">
+        <div class="search-results-header">
+            <h1>Search Results</h1>
+            <div id="search-info">
+                <p class="results-count">Searching for: <span class="search-query" id="search-query"></span></p>
+                <p class="results-count" id="results-count"></p>
+            </div>
+            <div style="margin-top: 1rem;">
+                <a href="javascript:history.back()" style="color: var(--secondary-color); text-decoration: none; margin-right: 1rem;">
+                    <i class="fas fa-arrow-left"></i> Go Back
+                </a>
+                <a href="index.html" style="color: var(--secondary-color); text-decoration: none;">
+                    <i class="fas fa-home"></i> Home
+                </a>
+            </div>
+        </div>
+
+        <div id="search-results">
+            <!-- Results will be populated by JavaScript -->
+        </div>
+
+        <div id="no-results" class="no-results" style="display: none;">
+            <h2>No Results Found</h2>
+            <p>We couldn't find any articles matching your search. Here are some suggestions:</p>
+            
+            <div style="margin: 2rem 0;">
+                <h3 style="color: var(--primary-color); margin-bottom: 1rem;">Try These Search Tips:</h3>
+                <ul style="text-align: left; max-width: 500px; margin: 0 auto; color: var(--text-light);">
+                    <li>Check your spelling</li>
+                    <li>Use different keywords</li>
+                    <li>Try broader search terms</li>
+                    <li>Search for topics like "fashion", "health", "travel", etc.</li>
+                </ul>
+            </div>
+            
+            <div style="margin: 2rem 0;">
+                <h3 style="color: var(--primary-color); margin-bottom: 1rem;">Popular Articles:</h3>
+                <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                    <a href="articles/sustainable-fashion-2025.html" style="color: var(--secondary-color); text-decoration: underline;">Sustainable Fashion</a>
+                    <a href="articles/wellness-morning-routines.html" style="color: var(--secondary-color); text-decoration: underline;">Morning Wellness</a>
+                    <a href="articles/smart-home-innovations.html" style="color: var(--secondary-color); text-decoration: underline;">Smart Home</a>
+                    <a href="articles/remote-work-destinations.html" style="color: var(--secondary-color); text-decoration: underline;">Digital Nomad</a>
+                </div>
+            </div>
+            
+            <a href="index.html" class="back-to-home">Back to Home</a>
+        </div>
+    </main>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay Updated</h2>
+                <p>Subscribe for the latest articles and insights</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <h3 class="logo-text">GlowForge</h3>
+                        <p>Premium lifestyle content for the modern connoisseur</p>
+                    </div>
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/GlowForgeMagazine" target="_blank" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://twitter.com/GlowForgeMag" target="_blank" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/glowforgemagazine" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.youtube.com/@GlowForgeMagazine" target="_blank" class="social-icon"><i class="fab fa-youtube"></i></a>
+                        <a href="https://www.linkedin.com/company/glowforge-magazine" target="_blank" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="categories/fashion.html">Fashion & Accessories</a></li>
+                        <li><a href="categories/health.html">Health & Beauty</a></li>
+                        <li><a href="categories/home.html">Home & Garden</a></li>
+                        <li><a href="categories/travel.html">Travel & Accommodation</a></li>
+                        <li><a href="categories/finance.html">Finance & Insurance</a></li>
+                        <li><a href="categories/food.html">Food & Beverage</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms-of-service.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <p>Email: editorial@glowforge.com</p>
+                    <p>Phone: +1 (212) 847-3692</p>
+                    <p>Address: 725 Fifth Avenue, Suite 1800</p>
+                    <p>New York, NY 10022</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 GlowForge. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Display search results when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            displaySearchResults();
+        });
+
+        function highlightText(text, query) {
+            if (!query) return text;
+            
+            const regex = new RegExp(`(${query})`, 'gi');
+            return text.replace(regex, '<mark style="background: #fff3cd; padding: 0 0.2rem; border-radius: 3px;">$1</mark>');
+        }
+
+        function displaySearchResults() {
+            const query = sessionStorage.getItem('searchQuery');
+            const resultsData = sessionStorage.getItem('searchResults');
+            
+            if (!query || !resultsData) {
+                // If no search data, redirect to home
+                window.location.href = 'index.html';
+                return;
+            }
+
+            const results = JSON.parse(resultsData);
+            const searchQueryElement = document.getElementById('search-query');
+            const resultsCountElement = document.getElementById('results-count');
+            const searchResultsContainer = document.getElementById('search-results');
+            const noResultsElement = document.getElementById('no-results');
+
+            // Display search query
+            searchQueryElement.textContent = query;
+            
+            if (results.length === 0) {
+                // Show no results message
+                resultsCountElement.textContent = 'No articles found';
+                noResultsElement.style.display = 'block';
+                searchResultsContainer.style.display = 'none';
+            } else {
+                // Display results count
+                resultsCountElement.textContent = `Found ${results.length} article${results.length === 1 ? '' : 's'}`;
+                
+                // Generate results HTML with highlighted search terms
+                searchResultsContainer.innerHTML = results.map(article => `
+                    <div class="search-result-item">
+                        <h2 class="result-title">
+                            <a href="${article.url}">${highlightText(article.title, query)}</a>
+                        </h2>
+                        <div class="result-meta">
+                            <span class="result-category">${highlightText(article.category, query)}</span>
+                            <span class="result-date"><i class="fas fa-calendar"></i> ${article.date}</span>
+                        </div>
+                        <p class="result-excerpt">${highlightText(article.excerpt, query)}</p>
+                        <a href="${article.url}" class="result-link">Read More →</a>
+                    </div>
+                `).join('');
+                
+                noResultsElement.style.display = 'none';
+                searchResultsContainer.style.display = 'block';
+            }
+
+            // Set search input value to current query
+            const searchInput = document.querySelector('.search-input');
+            if (searchInput) {
+                searchInput.value = query;
+            }
+            
+            // Store search in history (for future enhancement)
+            storeSearchHistory(query);
+        }
+        
+        function storeSearchHistory(query) {
+            let searchHistory = JSON.parse(localStorage.getItem('searchHistory') || '[]');
+            
+            // Remove if already exists and add to beginning
+            searchHistory = searchHistory.filter(item => item !== query);
+            searchHistory.unshift(query);
+            
+            // Keep only last 10 searches
+            searchHistory = searchHistory.slice(0, 10);
+            
+            localStorage.setItem('searchHistory', JSON.stringify(searchHistory));
+        }
+    </script>
+</body>
+</html>

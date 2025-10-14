@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlowForge - Premium Lifestyle Magazine</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Main Navigation Bar -->
+                <div class="main-nav">
+                    <!-- Brand Logo -->
+                    <div class="brand-container">
+                        <div class="logo">
+                            <h1 class="logo-text">
+                                <span class="logo-glow">Glow</span><span class="logo-forge">Forge</span>
+                            </h1>
+                            <div class="logo-tagline">
+                                <span class="tagline-icon">✨</span>
+                                <span>Premium Lifestyle Magazine</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Desktop Navigation -->
+                    <nav class="nav-desktop">
+                        <ul class="nav-menu">
+                            <li class="nav-item">
+                                <a href="index.html" class="nav-link active" data-category="home">
+                                    <i class="fas fa-home nav-icon"></i>
+                                    <span>Home</span>
+                                </a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="categories/fashion.html" class="nav-link" data-category="fashion" title="Fashion & Accessories">
+                                    <i class="fas fa-tshirt nav-icon"></i>
+                                    <span>Fashion</span>
+                                </a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="categories/health.html" class="nav-link" data-category="health" title="Health & Beauty">
+                                    <i class="fas fa-heart nav-icon"></i>
+                                    <span>Health</span>
+                                </a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="categories/home.html" class="nav-link" data-category="home-garden" title="Home & Garden">
+                                    <i class="fas fa-leaf nav-icon"></i>
+                                    <span>Home</span>
+                                </a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="categories/travel.html" class="nav-link" data-category="travel" title="Travel & Accommodation">
+                                    <i class="fas fa-plane nav-icon"></i>
+                                    <span>Travel</span>
+                                </a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="categories/finance.html" class="nav-link" data-category="finance" title="Finance & Insurance">
+                                    <i class="fas fa-chart-line nav-icon"></i>
+                                    <span>Finance</span>
+                                </a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="categories/food.html" class="nav-link" data-category="food" title="Food & Beverage">
+                                    <i class="fas fa-utensils nav-icon"></i>
+                                    <span>Food</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+
+                    <!-- Right Side Actions -->
+                    <div class="nav-actions">
+                        <!-- Enhanced Search -->
+                        <div class="search-wrapper">
+                            <div class="search-container">
+                                <input type="text" class="search-input" placeholder="Search articles...">
+                                <button class="search-btn">
+                                    <i class="fas fa-search"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Secondary Links (Hidden on Desktop) -->
+                        <div class="secondary-nav desktop-hidden">
+                            <a href="about.html" class="nav-link secondary">About</a>
+                            <a href="contact.html" class="nav-link secondary">Contact</a>
+                        </div>
+
+                        <!-- Social Links -->
+                        <div class="social-nav">
+                            <a href="https://www.facebook.com/GlowForgeMagazine" target="_blank" class="social-icon" title="Facebook">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="https://twitter.com/GlowForgeMag" target="_blank" class="social-icon" title="Twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="https://www.instagram.com/glowforgemagazine" target="_blank" class="social-icon" title="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://www.youtube.com/@GlowForgeMagazine" target="_blank" class="social-icon" title="YouTube">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                        </div>
+
+                        <!-- Mobile Menu Toggle -->
+                        <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                            <span class="hamburger-line"></span>
+                            <span class="hamburger-line"></span>
+                            <span class="hamburger-line"></span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Mobile Navigation -->
+                <div class="nav-mobile">
+                    <div class="mobile-nav-content">
+                        <div class="mobile-nav-header">
+                            <h3>Navigation</h3>
+                            <button class="mobile-close-btn">
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                        <ul class="mobile-nav-menu">
+                            <li><a href="index.html" class="mobile-nav-link active"><i class="fas fa-home"></i>Home</a></li>
+                            <li><a href="categories/fashion.html" class="mobile-nav-link"><i class="fas fa-tshirt"></i>Fashion & Accessories</a></li>
+                            <li><a href="categories/health.html" class="mobile-nav-link"><i class="fas fa-heart"></i>Health & Beauty</a></li>
+                            <li><a href="categories/home.html" class="mobile-nav-link"><i class="fas fa-leaf"></i>Home & Garden</a></li>
+                            <li><a href="categories/travel.html" class="mobile-nav-link"><i class="fas fa-plane"></i>Travel & Accommodation</a></li>
+                            <li><a href="categories/finance.html" class="mobile-nav-link"><i class="fas fa-chart-line"></i>Finance & Insurance</a></li>
+                            <li><a href="categories/food.html" class="mobile-nav-link"><i class="fas fa-utensils"></i>Food & Beverage</a></li>
+                            <li class="mobile-nav-divider"></li>
+                            <li><a href="about.html" class="mobile-nav-link"><i class="fas fa-info-circle"></i>About</a></li>
+                            <li><a href="contact.html" class="mobile-nav-link"><i class="fas fa-envelope"></i>Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="hero-title-accent">GlowForge</span>
+                </h1>
+                <p class="hero-subtitle">Premium Lifestyle Magazine</p>
+                <div class="hero-cta">
+                    <a href="#featured" class="cta-primary">Explore Articles</a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-indicator">
+                <span>Scroll Down</span>
+                <div class="scroll-arrow">↓</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Articles Section -->
+    <section id="featured" class="featured-section">
+        <div class="container">
+            <h2 class="section-title">Featured Articles</h2>
+            <div class="featured-grid">
+                <article class="featured-main">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="Sustainable Fashion Trends">
+                        <div class="article-category">Fashion & Accessories</div>
+                    </div>
+                    <div class="article-content">
+                        <h3 class="article-title">
+                            <a href="articles/sustainable-fashion-2025.html">The Future of Sustainable Fashion: Trends Shaping 2025</a>
+                        </h3>
+                        <p class="article-excerpt">Discover how eco-conscious fashion is revolutionizing the industry with innovative materials and ethical practices...</p>
+                        <div class="article-meta">
+                            <span class="article-date">March 15, 2025</span>
+                            <span class="article-read-time">8 min read</span>
+                        </div>
+                    </div>
+                </article>
+
+                <div class="featured-sidebar">
+                    <article class="sidebar-article">
+                        <div class="article-image">
+                            <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Morning Wellness Routines">
+                            <div class="article-category">Health & Beauty</div>
+                        </div>
+                        <div class="article-content">
+                            <h4 class="article-title">
+                                <a href="articles/wellness-morning-routines.html">Morning Wellness Routines That Transform Your Day</a>
+                            </h4>
+                            <div class="article-meta">
+                                <span class="article-date">January 20, 2025</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="sidebar-article">
+                        <div class="article-image">
+                            <img src="https://images.unsplash.com/photo-1558002038-1055907df827?ixlib=rb-4.0.3&auto=format&fit=crop&w=1558&q=80" alt="Smart Home Technology">
+                            <div class="article-category">Home & Garden</div>
+                        </div>
+                        <div class="article-content">
+                            <h4 class="article-title">
+                                <a href="articles/smart-home-innovations.html">Smart Home Innovations That Redefine Modern Living</a>
+                            </h4>
+                            <div class="article-meta">
+                                <span class="article-date">February 8, 2025</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="sidebar-article">
+                        <div class="article-image">
+                            <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Remote Work Travel">
+                            <div class="article-category">Travel & Accommodation</div>
+                        </div>
+                        <div class="article-content">
+                            <h4 class="article-title">
+                                <a href="articles/remote-work-destinations.html">Top Remote Work Destinations for Digital Nomads</a>
+                            </h4>
+                            <div class="article-meta">
+                                <span class="article-date">June 12, 2025</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories-section">
+        <div class="container">
+            <h2 class="section-title">Explore Categories</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?ixlib=rb-4.0.3&auto=format&fit=crop&w=1471&q=80" alt="Fashion & Accessories">
+                    </div>
+                    <div class="category-content">
+                        <h3>Fashion &<br>Accessories</h3>
+                        <p>Latest trends and timeless style guides</p>
+                        <a href="categories/fashion.html" class="category-link">
+                            <span>Explore</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Health & Beauty">
+                    </div>
+                    <div class="category-content">
+                        <h3>Health &<br>Beauty</h3>
+                        <p>Wellness tips and beauty innovations</p>
+                        <a href="categories/health.html" class="category-link">
+                            <span>Explore</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1558002038-1055907df827?ixlib=rb-4.0.3&auto=format&fit=crop&w=1558&q=80" alt="Home & Garden">
+                    </div>
+                    <div class="category-content">
+                        <h3>Home &<br>Garden</h3>
+                        <p>Interior design and gardening inspiration</p>
+                        <a href="categories/home.html" class="category-link">
+                            <span>Explore</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?ixlib=rb-4.0.3&auto=format&fit=crop&w=1435&q=80" alt="Travel & Accommodation">
+                    </div>
+                    <div class="category-content">
+                        <h3>Travel &<br>Accommodation</h3>
+                        <p>Luxury destinations and travel guides</p>
+                        <a href="categories/travel.html" class="category-link">
+                            <span>Explore</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Finance & Insurance">
+                    </div>
+                    <div class="category-content">
+                        <h3>Finance &<br>Insurance</h3>
+                        <p>Smart investment and protection strategies</p>
+                        <a href="categories/finance.html" class="category-link">
+                            <span>Explore</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Food & Beverage">
+                    </div>
+                    <div class="category-content">
+                        <h3>Food &<br>Beverage</h3>
+                        <p>Culinary adventures and fine dining</p>
+                        <a href="categories/food.html" class="category-link">
+                            <span>Explore</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay in the Loop</h2>
+                <p>Subscribe to our newsletter for the latest articles and exclusive content</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <h3 class="logo-text">GlowForge</h3>
+                        <p>Premium lifestyle content for the modern connoisseur</p>
+                    </div>
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/GlowForgeMagazine" target="_blank" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://twitter.com/GlowForgeMag" target="_blank" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/glowforgemagazine" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.youtube.com/@GlowForgeMagazine" target="_blank" class="social-icon"><i class="fab fa-youtube"></i></a>
+                        <a href="https://www.linkedin.com/company/glowforge-magazine" target="_blank" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="categories/fashion.html">Fashion & Accessories</a></li>
+                        <li><a href="categories/health.html">Health & Beauty</a></li>
+                        <li><a href="categories/home.html">Home & Garden</a></li>
+                        <li><a href="categories/travel.html">Travel & Accommodation</a></li>
+                        <li><a href="categories/finance.html">Finance & Insurance</a></li>
+                        <li><a href="categories/food.html">Food & Beverage</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms-of-service.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <p>Email: editorial@glowforge.com</p>
+                    <p>Phone: +1 (212) 847-3692</p>
+                    <p>Address: 725 Fifth Avenue, Suite 1800</p>
+                    <p>New York, NY 10022</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 GlowForge. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
